@@ -1,0 +1,248 @@
+{
+  "dataset": {
+    "adults": 19750,
+    "adults_represented_millions": 28.14,
+    "behaviour_features": 28,
+    "national_rates": {
+      "Mobile money": 0.892,
+      "Bank account": 0.283,
+      "Mobile bank": 0.326,
+      "SACCO": 0.117,
+      "Chama": 0.283,
+      "Fuliza": 0.184,
+      "Hustler Fund": 0.289,
+      "Digital app loan": 0.024,
+      "Private insurance": 0.063,
+      "NHIF / SHA": 0.194,
+      "NSSF": 0.114,
+      "Private pension": 0.017,
+      "Investments": 0.027,
+      "Informal loan (shop, friends, moneylender)": 0.381,
+      "Plans how to spend money": 0.571,
+      "Keeps money aside for emergencies": 0.332,
+      "Saves for old age": 0.151,
+      "Could find emergency funds in 30 days": 0.235,
+      "No debt stress": 0.622,
+      "Has defaulted on a loan": 0.356,
+      "Saves for day-to-day needs": 0.359,
+      "Saves for emergencies": 0.277,
+      "Saves for education": 0.099,
+      "Saves for business": 0.081,
+      "Saves for farming": 0.018,
+      "Smartphone": 0.515,
+      "Internet weekly or more": 0.482,
+      "Confident with apps": 0.521
+    }
+  },
+  "k_comparison": {
+    "3": {
+      "kmeans_silhouette": 0.2708,
+      "kmeans_stability_ari": 0.9846,
+      "mixture_bic": 459789.883,
+      "mixture_silhouette": 0.2647,
+      "mixture_stability_ari": 0.9655,
+      "mixture_smallest_segment_share": 0.1333,
+      "mixture_mean_max_posterior": 0.9614
+    },
+    "4": {
+      "kmeans_silhouette": 0.1901,
+      "kmeans_stability_ari": 0.9625,
+      "mixture_bic": 450436.5336,
+      "mixture_silhouette": 0.1579,
+      "mixture_stability_ari": 0.9626,
+      "mixture_smallest_segment_share": 0.1323,
+      "mixture_mean_max_posterior": 0.932
+    },
+    "5": {
+      "kmeans_silhouette": 0.1815,
+      "kmeans_stability_ari": 0.9612,
+      "mixture_bic": 446199.023,
+      "mixture_silhouette": 0.1532,
+      "mixture_stability_ari": 0.9474,
+      "mixture_smallest_segment_share": 0.1311,
+      "mixture_mean_max_posterior": 0.9145
+    },
+    "6": {
+      "kmeans_silhouette": 0.1458,
+      "kmeans_stability_ari": 0.7662,
+      "mixture_bic": 444189.6087,
+      "mixture_silhouette": 0.1243,
+      "mixture_stability_ari": 0.7867,
+      "mixture_smallest_segment_share": 0.0898,
+      "mixture_mean_max_posterior": 0.8956
+    },
+    "7": {
+      "kmeans_silhouette": 0.1404,
+      "kmeans_stability_ari": 0.7985,
+      "mixture_bic": 442540.2054,
+      "mixture_silhouette": 0.1199,
+      "mixture_stability_ari": 0.8323,
+      "mixture_smallest_segment_share": 0.101,
+      "mixture_mean_max_posterior": 0.8673
+    },
+    "8": {
+      "kmeans_silhouette": 0.1333,
+      "kmeans_stability_ari": 0.861,
+      "mixture_bic": 440936.4228,
+      "mixture_silhouette": 0.1187,
+      "mixture_stability_ari": 0.8383,
+      "mixture_smallest_segment_share": 0.0902,
+      "mixture_mean_max_posterior": 0.8476
+    },
+    "9": {
+      "kmeans_silhouette": 0.1345,
+      "kmeans_stability_ari": 0.6999,
+      "mixture_bic": 440069.5798,
+      "mixture_silhouette": 0.1157,
+      "mixture_stability_ari": 0.8331,
+      "mixture_smallest_segment_share": 0.0909,
+      "mixture_mean_max_posterior": 0.8357
+    },
+    "10": {
+      "kmeans_silhouette": 0.1373,
+      "kmeans_stability_ari": 0.8507,
+      "mixture_bic": 438643.4971,
+      "mixture_silhouette": 0.1185,
+      "mixture_stability_ari": 0.8435,
+      "mixture_smallest_segment_share": 0.0581,
+      "mixture_mean_max_posterior": 0.8298
+    }
+  },
+  "chosen_k": 5,
+  "model": {
+    "bic": 446199.0,
+    "mean_assignment_confidence": 0.914,
+    "agreement_with_kmeans_ari": 0.751
+  },
+  "personas": {
+    "Salaried planner": {
+      "adults_millions": 3.69,
+      "share": 0.131,
+      "financial_health_score": 0.633,
+      "who": "Formally employed, urban and educated. Already banked, insured and saving for retirement.",
+      "top_counties": {
+        "Nairobi City": 0.23,
+        "Kiambu": 0.111,
+        "Nakuru": 0.049
+      },
+      "signature_behaviours": {
+        "Saves for old age": 0.847,
+        "NSSF": 0.744,
+        "NHIF / SHA": 0.669,
+        "Bank account": 0.537,
+        "Internet weekly or more": 0.354
+      },
+      "needs": "Growing wealth: pension top-ups, investments, insurance cover, home and education loans.",
+      "offer": "Voluntary pension and money market funds, bundled cover, salary-linked credit.",
+      "channel": "Banking app and payroll partnerships; relationship managers for the top end.",
+      "watch": "Easy to lose to a rival with a better rate: protect with loyalty pricing."
+    },
+    "Debt-free digital saver": {
+      "adults_millions": 5.34,
+      "share": 0.19,
+      "financial_health_score": 0.499,
+      "who": "Young, urban, smartphone users who avoid debt and keep money aside.",
+      "top_counties": {
+        "Nairobi City": 0.179,
+        "Kiambu": 0.059,
+        "Nakuru": 0.057
+      },
+      "signature_behaviours": {
+        "Internet weekly or more": 0.42,
+        "Smartphone": 0.402,
+        "Confident with apps": 0.271,
+        "No debt stress": 0.165,
+        "Keeps money aside for emergencies": 0.124
+      },
+      "needs": "Somewhere better than mobile money to grow savings, and simple protection.",
+      "offer": "Goal-based savings with interest, a first money market fund, micro-insurance.",
+      "channel": "In-app journeys and push nudges; no branch visit needed.",
+      "watch": "Low credit appetite: lead with saving, not loans."
+    },
+    "Stretched digital borrower": {
+      "adults_millions": 5.52,
+      "share": 0.196,
+      "financial_health_score": 0.452,
+      "who": "Young, urban, digital and heavy users of Fuliza and the Hustler Fund; most have defaulted.",
+      "top_counties": {
+        "Nairobi City": 0.155,
+        "Kiambu": 0.098,
+        "Nakuru": 0.049
+      },
+      "signature_behaviours": {
+        "Internet weekly or more": 0.458,
+        "Smartphone": 0.435,
+        "Hustler Fund": 0.417,
+        "Has defaulted on a loan": 0.416,
+        "Confident with apps": 0.277
+      },
+      "needs": "Getting debt under control without losing access to credit.",
+      "offer": "Debt consolidation, credit tied to a savings habit, repayment reminders, money coaching.",
+      "channel": "App and USSD, with plain-language repayment plans.",
+      "watch": "High default risk: limits should grow only with on-time repayment."
+    },
+    "Community borrower": {
+      "adults_millions": 6.88,
+      "share": 0.244,
+      "financial_health_score": 0.383,
+      "who": "Older, rural and lower-income; few smartphones. Lives on chama savings and shop or moneylender credit.",
+      "top_counties": {
+        "Meru": 0.058,
+        "Kiambu": 0.044,
+        "Kakamega": 0.042
+      },
+      "signature_behaviours": {
+        "Informal loan (shop, friends, moneylender)": 0.313,
+        "Has defaulted on a loan": 0.262,
+        "Chama": 0.145,
+        "Hustler Fund": 0.092,
+        "Mobile money": 0.039
+      },
+      "needs": "Cheaper, safer credit and a safe place for group savings.",
+      "offer": "Digital chama wallets, group loans, crop or stock-based credit, agent banking.",
+      "channel": "Agents, USSD and chama meetings, in Kiswahili and local languages.",
+      "watch": "Most worried about daily needs: price for affordability and avoid harsh recovery."
+    },
+    "Offline and left out": {
+      "adults_millions": 6.71,
+      "share": 0.239,
+      "financial_health_score": 0.359,
+      "who": "Older, rural and poorest; mostly women. Few smartphones, a third without mobile money, almost no other financial service.",
+      "top_counties": {
+        "Nakuru": 0.046,
+        "Kitui": 0.043,
+        "Kakamega": 0.037
+      },
+      "signature_behaviours": {
+        "No debt stress": 0.193,
+        "Saves for farming": -0.011,
+        "Private pension": -0.015,
+        "Digital app loan": -0.024,
+        "Investments": -0.026
+      },
+      "needs": "First steps: a phone, an ID, mobile money and a tiny savings habit.",
+      "offer": "Free basic mobile wallet, micro-savings, links to social protection payments.",
+      "channel": "Agents and community groups; feature-phone USSD.",
+      "watch": "A social-impact segment: low revenue now, high lifetime potential."
+    }
+  },
+  "quiz": {
+    "accuracy_unseen_clusters": 0.909,
+    "max_questions": 5,
+    "questions_used": [
+      "Mobile bank",
+      "SACCO",
+      "Chama",
+      "Hustler Fund",
+      "NSSF",
+      "Informal loan (shop, friends, moneylender)",
+      "Plans how to spend money",
+      "Saves for old age",
+      "Has defaulted on a loan",
+      "Smartphone",
+      "Internet weekly or more",
+      "Confident with apps"
+    ],
+    "rules": "|--- Internet weekly or more <= 0.5\n|   |--- Has defaulted on a loan <= 0.5\n|   |   |--- Chama <= 0.5\n|   |   |   |--- Mobile bank <= 0.5\n|   |   |   |   |--- Hustler Fund <= 0.5\n|   |   |   |   |   |--- class: Offline and left out\n|   |   |   |   |--- Hustler Fund >  0.5\n|   |   |   |   |   |--- class: Community borrower\n|   |   |   |--- Mobile bank >  0.5\n|   |   |   |   |--- Smartphone <= 0.5\n|   |   |   |   |   |--- class: Community borrower\n|   |   |   |   |--- Smartphone >  0.5\n|   |   |   |   |   |--- class: Debt-free digital saver\n|   |   |--- Chama >  0.5\n|   |   |   |--- Informal loan (shop, friends, moneylender) <= 0.5\n|   |   |   |   |--- Plans how to spend money <= 0.5\n|   |   |   |   |   |--- class: Offline and left out\n|   |   |   |   |--- Plans how to spend money >  0.5\n|   |   |   |   |   |--- class: Community borrower\n|   |   |   |--- Informal loan (shop, friends, moneylender) >  0.5\n|   |   |   |   |--- Saves for old age <= 0.5\n|   |   |   |   |   |--- class: Community borrower\n|   |   |   |   |--- Saves for old age >  0.5\n|   |   |   |   |   |--- class: Salaried planner\n|   |--- Has defaulted on a loan >  0.5\n|   |   |--- NSSF <= 0.5\n|   |   |   |--- Smartphone <= 0.5\n|   |   |   |   |--- Saves for old age <= 0.5\n|   |   |   |   |   |--- class: Community borrower\n|   |   |   |   |--- Saves for old age >  0.5\n|   |   |   |   |   |--- class: Community borrower\n|   |   |   |--- Smartphone >  0.5\n|   |   |   |   |--- Confident with apps <= 0.5\n|   |   |   |   |   |--- class: Community borrower\n|   |   |   |   |--- Confident with apps >  0.5\n|   |   |   |   |   |--- class: Stretched digital borrower\n|   |   |--- NSSF >  0.5\n|   |   |   |--- Informal loan (shop, friends, moneylender) <= 0.5\n|   |   |   |   |--- class: Salaried planner\n|   |   |   |--- Informal loan (shop, friends, moneylender) >  0.5\n|   |   |   |   |--- class: Salaried planner\n|--- Internet weekly or more >  0.5\n|   |--- Saves for old age <= 0.5\n|   |   |--- Has defaulted on a loan <= 0.5\n|   |   |   |--- Hustler Fund <= 0.5\n|   |   |   |   |--- Smartphone <= 0.5\n|   |   |   |   |   |--- class: Debt-free digital saver\n|   |   |   |   |--- Smartphone >  0.5\n|   |   |   |   |   |--- class: Debt-free digital saver\n|   |   |   |--- Hustler Fund >  0.5\n|   |   |   |   |--- Mobile bank <= 0.5\n|   |   |   |   |   |--- class: Stretched digital borrower\n|   |   |   |   |--- Mobile bank >  0.5\n|   |   |   |   |   |--- class: Stretched digital borrower\n|   |   |--- Has defaulted on a loan >  0.5\n|   |   |   |--- Smartphone <= 0.5\n|   |   |   |   |--- Confident with apps <= 0.5\n|   |   |   |   |   |--- class: Community borrower\n|   |   |   |   |--- Confident with apps >  0.5\n|   |   |   |   |   |--- class: Stretched digital borrower\n|   |   |   |--- Smartphone >  0.5\n|   |   |   |   |--- Confident with apps <= 0.5\n|   |   |   |   |   |--- class: Stretched digital borrower\n|   |   |   |   |--- Confident with apps >  0.5\n|   |   |   |   |   |--- class: Stretched digital borrower\n|   |--- Saves for old age >  0.5\n|   |   |--- NSSF <= 0.5\n|   |   |   |--- Has defaulted on a loan <= 0.5\n|   |   |   |   |--- SACCO <= 0.5\n|   |   |   |   |   |--- class: Salaried planner\n|   |   |   |   |--- SACCO >  0.5\n|   |   |   |   |   |--- class: Salaried planner\n|   |   |   |--- Has defaulted on a loan >  0.5\n|   |   |   |   |--- SACCO <= 0.5\n|   |   |   |   |   |--- class: Stretched digital borrower\n|   |   |   |   |--- SACCO >  0.5\n|   |   |   |   |   |--- class: Salaried planner\n|   |   |--- NSSF >  0.5\n|   |   |   |--- class: Salaried planner\n"
+  }
+}
