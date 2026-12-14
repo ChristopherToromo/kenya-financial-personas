@@ -70,7 +70,7 @@ def main() -> dict:
                     .head(3).round(3).to_dict() for n, g in d.groupby("persona")}
     results["personas"] = {n: {
         "adults_millions": round(size[n] / 1e6, 2), "share": round(size[n] / size.sum(), 3),
-        "financial_health_score": round(float(fh[n]), 3), "who": who.loc[n].round(3).to_dict(),
+        "financial_health_score": round(float(fh[n]), 3), "demographics": who.loc[n].round(3).to_dict(),
         "top_counties": top_counties[n],
         "signature_behaviours": (prof[n] - overall).sort_values(ascending=False).head(5).round(3).to_dict(),
         **personas.PLAYBOOK[n]} for n in order}

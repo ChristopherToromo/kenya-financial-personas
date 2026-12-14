@@ -119,7 +119,14 @@
       "adults_millions": 3.69,
       "share": 0.131,
       "financial_health_score": 0.633,
-      "who": "Formally employed, urban and educated. Already banked, insured and saving for retirement.",
+      "demographics": {
+        "Median age": 37.0,
+        "Women": 0.332,
+        "Urban": 0.642,
+        "Poorest 40%": 0.087,
+        "Formally employed": 0.58,
+        "Very worried about daily needs": 0.247
+      },
       "top_counties": {
         "Nairobi City": 0.23,
         "Kiambu": 0.111,
@@ -132,6 +139,7 @@
         "Bank account": 0.537,
         "Internet weekly or more": 0.354
       },
+      "who": "Formally employed, urban and educated. Already banked, insured and saving for retirement.",
       "needs": "Growing wealth: pension top-ups, investments, insurance cover, home and education loans.",
       "offer": "Voluntary pension and money market funds, bundled cover, salary-linked credit.",
       "channel": "Banking app and payroll partnerships; relationship managers for the top end.",
@@ -141,7 +149,14 @@
       "adults_millions": 5.34,
       "share": 0.19,
       "financial_health_score": 0.499,
-      "who": "Young, urban, smartphone users who avoid debt and keep money aside.",
+      "demographics": {
+        "Median age": 30.0,
+        "Women": 0.511,
+        "Urban": 0.597,
+        "Poorest 40%": 0.172,
+        "Formally employed": 0.106,
+        "Very worried about daily needs": 0.266
+      },
       "top_counties": {
         "Nairobi City": 0.179,
         "Kiambu": 0.059,
@@ -154,6 +169,7 @@
         "No debt stress": 0.165,
         "Keeps money aside for emergencies": 0.124
       },
+      "who": "Young, urban, smartphone users who avoid debt and keep money aside.",
       "needs": "Somewhere better than mobile money to grow savings, and simple protection.",
       "offer": "Goal-based savings with interest, a first money market fund, micro-insurance.",
       "channel": "In-app journeys and push nudges; no branch visit needed.",
@@ -163,7 +179,14 @@
       "adults_millions": 5.52,
       "share": 0.196,
       "financial_health_score": 0.452,
-      "who": "Young, urban, digital and heavy users of Fuliza and the Hustler Fund; most have defaulted.",
+      "demographics": {
+        "Median age": 30.0,
+        "Women": 0.487,
+        "Urban": 0.576,
+        "Poorest 40%": 0.194,
+        "Formally employed": 0.093,
+        "Very worried about daily needs": 0.429
+      },
       "top_counties": {
         "Nairobi City": 0.155,
         "Kiambu": 0.098,
@@ -176,6 +199,7 @@
         "Has defaulted on a loan": 0.416,
         "Confident with apps": 0.277
       },
+      "who": "Young, urban, digital and heavy users of Fuliza and the Hustler Fund; most have defaulted.",
       "needs": "Getting debt under control without losing access to credit.",
       "offer": "Debt consolidation, credit tied to a savings habit, repayment reminders, money coaching.",
       "channel": "App and USSD, with plain-language repayment plans.",
@@ -185,7 +209,14 @@
       "adults_millions": 6.88,
       "share": 0.244,
       "financial_health_score": 0.383,
-      "who": "Older, rural and lower-income; few smartphones. Lives on chama savings and shop or moneylender credit.",
+      "demographics": {
+        "Median age": 41.0,
+        "Women": 0.588,
+        "Urban": 0.252,
+        "Poorest 40%": 0.589,
+        "Formally employed": 0.044,
+        "Very worried about daily needs": 0.574
+      },
       "top_counties": {
         "Meru": 0.058,
         "Kiambu": 0.044,
@@ -198,6 +229,7 @@
         "Hustler Fund": 0.092,
         "Mobile money": 0.039
       },
+      "who": "Older, rural and lower-income; few smartphones. Lives on chama savings and shop or moneylender credit.",
       "needs": "Cheaper, safer credit and a safe place for group savings.",
       "offer": "Digital chama wallets, group loans, crop or stock-based credit, agent banking.",
       "channel": "Agents, USSD and chama meetings, in Kiswahili and local languages.",
@@ -207,7 +239,14 @@
       "adults_millions": 6.71,
       "share": 0.239,
       "financial_health_score": 0.359,
-      "who": "Older, rural and poorest; mostly women. Few smartphones, a third without mobile money, almost no other financial service.",
+      "demographics": {
+        "Median age": 42.0,
+        "Women": 0.567,
+        "Urban": 0.187,
+        "Poorest 40%": 0.661,
+        "Formally employed": 0.029,
+        "Very worried about daily needs": 0.456
+      },
       "top_counties": {
         "Nakuru": 0.046,
         "Kitui": 0.043,
@@ -220,6 +259,7 @@
         "Digital app loan": -0.024,
         "Investments": -0.026
       },
+      "who": "Older, rural and poorest; mostly women. Few smartphones, a third without mobile money, almost no other financial service.",
       "needs": "First steps: a phone, an ID, mobile money and a tiny savings habit.",
       "offer": "Free basic mobile wallet, micro-savings, links to social protection payments.",
       "channel": "Agents and community groups; feature-phone USSD.",
